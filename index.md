@@ -4,34 +4,35 @@ layout: homepage
 
 ## About Me
 
-I am currently a 5th year CS Ph.D. student at the [University of Maryland](https://www.cs.umd.edu/), supervised by [Professor Ming Lin](https://www.cs.umd.edu/~lin/) at the [GAMMA Group](https://gamma.umd.edu/). My north star in research is safer, more transparent, and interpretable autonomous driving. 
-I believe that designing deep learning frameworks for driving with interpretable and transferable priors in mind will ultimately lead to safer, socially-viable, and impactful policies. 
-More specifically, my research interest involves combining simulation techniques and deep learning for autonomous driving and general multi-agent interaction scenarios. 
-While this paradigm has been explored for physics-based simulation, applying it to traffic simulation is challenging since existing mathematical models of simulation describe approximations (rather than exact pathing) of human beings. 
-Previously, I interned at [Waymo](https://waymo.com/) with Omar Makhlouf, [Kitware](https://www.kitware.com/) with Brian Clipp and at [GESDISC, NASA Goddard SFC / ADNET Systems](https://disc.gsfc.nasa.gov/) with Arif Albayrak, William Teng, and Mohammad Khayat.
-Aside from my thesis work in autonomous driving, I am also working on projects in social virtual reality, e-sports, and public health. 
+Hi! I am currently a Machine Learning Engineer at Waymo, working on World Models. 
+I received my Ph.D. in Computer Science at the [University of Maryland](https://www.cs.umd.edu/), advised by [Professor Ming Lin](https://www.cs.umd.edu/~lin/) at the [GAMMA Group](https://gamma.umd.edu/). My north star in research is safer, more transparent, and interpretable autonomous driving. 
 
-I am currently at Waymo, as an ML engineer on the Simulation team! 🚙
+I believe that designing deep learning frameworks for driving with interpretable and transferable priors in mind will ultimately lead to safer, socially-viable, and impactful policies. 
+More specifically, my research interest involves using classical traffic simulation concepts as priors for traffic-focused world models.
+
+Previously, I interned at [Waymo](https://waymo.com/) with Omar Makhlouf, [Kitware](https://www.kitware.com/) with Brian Clipp and at [GESDISC, NASA Goddard SFC / ADNET Systems](https://disc.gsfc.nasa.gov/) with Arif Albayrak, William Teng, and Mohammad Khayat.
 
 ## Education
 
-**Ph.D in Computer Science**, Aug 2020 - Aug 2025 <br>
+**Ph.D in Computer Science**, Aug 2020 - Dec 2025 <br>
 University of Maryland, College Park <br>
 
-**B.S. in Computer Science**, Aug 2016 - Aug 2019<br>
+**B.S. in Computer Science**, Aug 2016 - Dec 2019<br>
 University of Maryland, College Park <br>
 QUEST; CS; University Honors <br>
 
 ## News 
+- **[Sept. 2026]** I presented Polysona at IROS 2026! 🚗
 - **[Aug. 2025]** I successfully defended my PhD thesis!! 🎉 
 - **[Jun. 2025]** Working with REU students for this summer term. 🌻
-- **[Jun. 2025]** Our paper on Quantifying and Modeling Driving Style in Trajectory Forecasting is accepted to IROS 2025! 🎉
+
+<!-- - **[Jun. 2025]** Our paper on Quantifying and Modeling Driving Style in Trajectory Forecasting is accepted to IROS 2025! 🎉
 - **[May 2025]** SensAug paper has been accepted to ICML 2025! 🎉
 - **[Mar. 2025]** Passed my preliminary exam and successfully advanced to candidacy 😁
 - **[Feb. 2025]** Parallelized Differentiable Traffic Simulation paper is accepted to ICRA 2025! 🎉
 - **[Jan. 2025]** I was selected for Future Leaders in Robotics and AI seminar series! 🎉
 - **[Jul. 2024]** "Deep Stochastic Kinematic Models for Probabilistic Motion Forecasting in Traffic" is accepted to IROS 2024! 🎉
-- **[Jul. 2024]** Our paper on our co-simulated driving and traffic simulation in VR, TRAVERSE, is accepted to IROS 2024! 🎉
+- **[Jul. 2024]** Our paper on our co-simulated driving and traffic simulation in VR, TRAVERSE, is accepted to IROS 2024! 🎉 -->
 
 <!-- - **[May 2024]** Began summer internship at [Waymo](https://waymo.com/) in Oxford, UK!
 - **[Mar. 2024]** I received the [Maryland Transportation Initiative Fellowship](https://mti.umd.edu/MTI-fellowship-initiative)! 🎉
@@ -64,7 +65,11 @@ QUEST; CS; University Honors <br>
 - President's Scholarship, Fall 2016 - Spring 2020
 
 ## Hobbies and Side Quests
-FPS and RPG games are one of my favorite past times. Currently, I play VALORANT and Genshin Impact. Two of my favorite titles of all time are Legend of Zelda: Breath of the Wild, and [Enderal: Forgotten Stories](https://store.steampowered.com/app/933480/Enderal_Forgotten_Stories/), which started out as a Skyrim mod but has a beautiful storyline and fun combat mechanics. I can't recommend Enderal enough.. if you like Skyrim, you will love Enderal. My favorite music to listen to is original soundtracks from video games, films, and classical music (particularly Liszt and Rachmaninoff).
+FPS and RPG games are one of my favorite pastimes. Currently, I play VALORANT and Genshin Impact. Two of my favorite titles of all time are Legend of Zelda: Breath of the Wild, and [Enderal: Forgotten Stories](https://store.steampowered.com/app/933480/Enderal_Forgotten_Stories/), which started out as a Skyrim mod but has a beautiful storyline and fun combat mechanics. I can't recommend Enderal enough.. if you like Skyrim, you will love Enderal. My favorite music to listen to is original soundtracks from video games, films, and classical music (particularly Liszt and Rachmaninoff).
+
+<p align="center">
+  <img src="./assets/img/esports_2025.JPG" width="300" alt="VALORANT Esports Tournament 2025"/>
+</p>
 
 I also played on the UMD women's club ice hockey team from 2016-2019 as left wing. It was a blast. Check out the team [Instagram](https://www.instagram.com/terpswhockey/) if you want to support! 
 <!-- ![UMD WICE 2019](./assets/img/wice2019.jpeg "WICE 2019") -->
